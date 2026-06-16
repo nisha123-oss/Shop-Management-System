@@ -1,8 +1,5 @@
 
 # ============================================================
-# SHOP MANAGEMENT SYSTEM (CustomTkinter + MySQL)
-# Theme: Dark
-# Default Admin Credentials:
 # Username : username
 # Password : ng
 # ============================================================
